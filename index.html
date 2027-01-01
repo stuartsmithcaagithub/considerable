@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Considerable</title>
+<meta name="claude:search" content="A home bar cocktail menu laid out like a restaurant drinks list and organised by the avalanche danger scale, from Low (a spritz, a highball, vermouth and tonic) through Moderate (sours, fizzes and gin and tonics) and Considerable (strong sours and stirred drinks) to High (a list of whiskies, rums and tequilas served neat) and Extreme (a joke entry). Each drink has an avalanche-themed name, its classic name, ingredients and a fold-out spec for the person mixing it. An alpenglow mountain illustration in Campari red and Aperol orange heads the page with a danger-scale strip, and a stock checklist sits at the bottom.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Karla:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#150b0d);--ink:light-dark(#1d1012,#f5ecec);--soft:light-dark(#6b5457,#bfa9ab);--line:light-dark(#ecdfe0,#3a2629);--red:#a3122a;--orange:#ff6b1a;--panel:light-dark(#fbf3f2,#1f1214);--low:#52ba4a;--mod:#fff300;--con:#f79218;--high:#ef1c29;--ext:#231f20}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Karla,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1100px;margin-inline:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--red);color:#fff;overflow:hidden;padding-bottom:0}
+.hero .wrap{padding-top:clamp(24px,5vw,60px)}
+.hero h1{font-size:clamp(46px,8vw,84px)}
+.hero .loc{margin:.5em 0 0;font-size:15px;font-weight:600;color:#ffd2bd}
+.hero p{margin:.7em 0 0;font-size:18px;max-width:34em;color:#ffe9df}
+.scale{display:flex;gap:4px;margin-top:22px;max-width:520px}
+.scale span{flex:1;padding:8px 6px 7px;font:700 13px Karla,sans-serif;text-align:center;border-radius:4px;opacity:.38;color:#111}
+@media (max-width:560px){.scale span{flex:1 1 auto;white-space:nowrap;font-size:11.5px;padding:7px 4px 6px}}
+.scale span.on{opacity:1;outline:3px solid #fff;outline-offset:2px}
+.scale .l{background:var(--low)}.scale .m{background:var(--mod)}.scale .c{background:var(--con)}.scale .h{background:var(--high)}.scale .x{background:var(--ext);color:#fff}
+.hero svg{display:block;width:100%;height:clamp(150px,24vw,290px);margin-top:clamp(18px,3vw,36px)}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;padding:10px 14px;border-radius:999px;background:var(--panel)}
+nav a:focus-visible{outline:3px solid var(--orange)}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <h1>Considerable</h1>
+    <p class="loc">Mason Road · Revelstoke</p>
+    <p>Our favourite cocktails, made at home with a view of Mount Begbie. The menu runs from Low to Extreme; pick your hazard.</p>
+    <div class="scale" aria-label="Avalanche danger scale, set to Considerable"><span class="l">Low</span><span class="m">Moderate</span><span class="c on">Considerable</span><span class="h">High</span><span class="x">Extreme</span></div>
+  </div>
+  <svg viewBox="0 0 1200 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a3122a"/><stop offset="1" stop-color="#ff6b1a"/></linearGradient></defs>
+    <rect width="1200" height="320" fill="url(#sky)"/>
+    <circle cx="930" cy="70" r="26" fill="#ffd9c2"/>
+    <path d="M0 230 L140 150 L230 190 L360 110 L470 175 L560 135 L700 200 L820 120 L960 185 L1080 140 L1200 190 L1200 320 L0 320Z" fill="#ffb08a" opacity=".55"/>
+    <path d="M0 260 L120 200 L210 230 L330 120 L380 150 L420 100 L470 150 L520 125 L640 235 L760 170 L880 240 L1010 160 L1200 250 L1200 320 L0 320Z" fill="#d8434a"/>
+    <path d="M330 120 L380 150 L420 100 L470 150 L520 125 L548 150 L500 160 L470 175 L420 140 L380 168 L345 150Z" fill="#fff4ef"/>
+    <path d="M1010 160 L1060 185 L1030 190 L1000 182 L975 186Z" fill="#fff4ef"/>
+    <path d="M0 320 L0 285 L150 250 L300 290 L480 245 L620 285 L800 255 L980 295 L1200 265 L1200 320Z" fill="#5b0a17"/>
+    <g fill="#3a0610"><path d="M90 300 l14 -40 l14 40Z"/><path d="M118 304 l10 -28 l10 28Z"/><path d="M700 296 l16 -46 l16 46Z"/><path d="M732 300 l11 -30 l11 30Z"/><path d="M1050 304 l15 -42 l15 42Z"/></g>
+  </svg>
+</header>
+<nav class="scroll" aria-label="Menu sections">
+  <a href="#low">Low</a><a href="#moderate">Moderate</a><a href="#gin">Gin &amp; tonic</a><a href="#considerable">Considerable</a><a href="#high">High</a><a href="#extreme">Extreme</a><a href="#stock">Beacon check</a>
+</nav>
+
+<style>
+section h2{font-size:clamp(32px,4.5vw,46px);display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+section h2 i{width:22px;height:22px;border-radius:4px;flex:none;display:inline-block}
+section .intro{color:var(--soft);margin:.5em 0 0;max-width:40em}
+.drinks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(20px,3vw,40px);margin-top:28px}
+.drink h3{font-size:clamp(26px,3vw,32px)}
+.drink .classic{color:var(--red);font-weight:700;margin:.25em 0 .35em}
+:root[data-theme=dark] .drink .classic{color:var(--orange)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .drink .classic{color:var(--orange)}}
+.drink p{margin:0}
+.drink .also{margin-top:.5em;color:var(--soft)}
+details{margin-top:.7em;border-top:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;padding:10px 0;min-height:44px}
+summary:focus-visible{outline:3px solid var(--orange)}
+details ul{margin:0 0 10px;padding-left:1.1em}
+details .how{margin:0 0 12px;color:var(--soft)}
+.alt{background:var(--panel)}
+#high .rot{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:28px}
+#high h3.col{font-family:Karla,sans-serif;font-weight:700;font-size:18px;padding-bottom:8px;border-bottom:3px solid var(--high);margin-bottom:6px}
+#gin{margin-top:clamp(36px,5vw,56px);padding-top:clamp(24px,3vw,36px);border-top:1px solid var(--line)}
+#gin .subhead{font-size:clamp(28px,3.5vw,36px)}
+#gin .feature{margin-top:28px;padding:clamp(18px,3vw,28px);border-radius:12px;background:var(--panel);border-left:6px solid var(--high)}
+#gin .feature h3{font-size:clamp(26px,3vw,32px)}
+#gin .feature .sub{color:var(--soft);margin:.5em 0;max-width:46em}
+#gin .feature ul{margin:.6em 0;padding-left:1.3em;max-width:46em}
+#gin .feature li{padding:4px 0}
+#gin .rot{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:28px}
+#gin h3.col{font-family:Karla,sans-serif;font-weight:700;font-size:18px;padding-bottom:8px;border-bottom:3px solid var(--orange);margin-bottom:6px}
+.gin{padding:12px 0;border-bottom:1px solid var(--line)}
+.gin b{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:24px;display:block;line-height:1.15}
+.gin span{color:var(--soft)}
+.gin.always b::after{content:"House";font:700 13px Karla,sans-serif;color:#fff;background:var(--red);border-radius:999px;padding:3px 9px;margin-left:10px;vertical-align:middle}
+.gin.open b::after{content:"Open";font:700 13px Karla,sans-serif;color:#fff;background:var(--red);border-radius:999px;padding:3px 9px;margin-left:10px;vertical-align:middle}
+</style>
+<div id="menu"></div>
+
+<style>
+#stock .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px;margin-top:24px}
+#stock h3{font-family:Karla,sans-serif;font-weight:700;font-size:18px;margin-bottom:6px}
+#stock ul{margin:0;padding-left:1.1em}
+#stock li{padding:2px 0}
+#stock .sub3{margin-top:28px}
+#stock .pours{margin:0;padding-left:1.1em;max-width:46em}
+#stock .pours li{padding:3px 0}
+#stock .note{color:var(--soft);margin-top:20px;max-width:46em}
+footer{background:var(--red);color:#ffe3d6;text-align:center;padding:22px 16px}
+footer p{margin:0}
+</style>
+<section id="stock" class="band alt">
+  <div class="wrap">
+    <h2>Beacon check</h2>
+    <p class="intro">Behind the bar, before the first guest arrives: check that everything below is in the house, cold where it says, and ready to go, so any drink on the menu can be made on the night.</p>
+    <div class="cols" id="stocklist"></div>
+    <h3 class="sub3">Standard pours</h3>
+    <p class="note" style="margin-top:4px">Measure every pour. Guessing is how a Moderate evening turns Considerable.</p>
+    <ul class="pours"><li><b>Cocktails:</b> the spirit as written in each spec, usually 45 to 60 ml.</li><li><b>Gin &amp; tonic:</b> 50 ml gin with 100 to 125 ml tonic.</li><li><b>Neat:</b> 45 ml; Monkey 47 neat, 30 ml.</li><li><b>A double:</b> twice the spirit, which raises its danger rating a level or two.</li></ul>
+    <p class="note"><b>Snowmaking.</b> Soda water from the fizz machine: fill the bottle with filtered water and chill it in the fridge for a few hours, then carbonate on the strongest setting. Nothing else goes in. Make it close to serving and keep it capped and cold, since cold water holds the most fizz.</p>
+    <p class="note"><b>House twist.</b> Thin peel with little pith, squeezed peel-side down over the glass, rubbed round the rim and dropped in.</p>
+  </div>
+</section>
+<footer><p>Considerable · Mason Road, Revelstoke</p></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const colour={Low:"var(--low)",Moderate:"var(--mod)",Considerable:"var(--con)",High:"var(--high)",Extreme:"var(--ext)"};
+
+const sections=[
+ {
+  "id": "low",
+  "level": "Low",
+  "intro": "Light, long and bubbly: spritzes, highballs and vermouth and tonic. Generally safe conditions; a good place to start the evening.",
+  "drinks": [
+   {
+    "name": "The Dolomite",
+    "classic": "Aperol Spritz",
+    "desc": "Aperol, prosecco, a splash of soda, orange wheel. Poured heavy on the Aperol, the way they serve it in the Dolomites.",
+    "spec": [
+     "90 ml Aperol",
+     "60 ml prosecco",
+     "About 20 ml soda",
+     "Orange wheel"
+    ],
+    "how": "Build over ice in a large wine glass: Aperol first, then prosecco, then soda. Stir once gently, then adjust to taste in the glass."
+   },
+   {
+    "name": "Wind Loading",
+    "classic": "Aperol–ginger highball (house original)",
+    "desc": "Gin, Aperol and fresh lemon, lengthened with ginger ale. Bitter orange up front, ginger blowing in behind.",
+    "spec": [
+     "30 ml house London dry gin (Kirkland Signature)",
+     "20 to 30 ml Aperol",
+     "15 ml fresh lemon juice",
+     "90 to 120 ml Fever-Tree ginger ale",
+     "Orange wheel or an expressed lemon peel"
+    ],
+    "how": "Shake the gin, Aperol and lemon with ice and strain into a highball over fresh ice. Top with ginger ale down a bar spoon, starting at 90 ml, and lift once. Too sweet: add 5 ml lemon."
+   },
+   {
+    "name": "Surface Hoar",
+    "classic": "Vermouth & Tonic",
+    "desc": "Esquimalt dry vermouth and tonic in equal parts, with an expressed lemon peel. Light, crisp and low in alcohol, like the delicate frost it's named after.",
+    "spec": [
+     "60 ml Esquimalt Dry vermouth (from the fridge)",
+     "60 ml Fever-Tree Indian tonic",
+     "Lemon peel"
+    ],
+    "how": "Build over ice in a wine glass: vermouth, then tonic down a bar spoon. Express the peel over the top and drop it in. For a lighter drink, add a little more tonic, but keep it close to 1:1 or it turns bland.",
+    "also": "Also with: Dolin Blanc in place of the Esquimalt (untried; sweeter and softer)."
+   },
+   {
+    "name": "Spring Conditions",
+    "classic": "Limoncello Spritz",
+    "desc": "Limoncello, prosecco and soda, poured lighter on the limoncello than usual so it stays bright rather than sweet.",
+    "spec": [
+     "30 ml limoncello, from the freezer",
+     "90 ml prosecco",
+     "30 ml soda",
+     "Lemon wheel or twist"
+    ],
+    "how": "Build over ice in a large wine glass: limoncello, then prosecco, then soda. Stir once gently. More limoncello makes it sweeter; past about 45 ml it belongs in Moderate."
+   }
+  ]
+ },
+ {
+  "id": "moderate",
+  "level": "Moderate",
+  "intro": "Shaken with fresh citrus or topped with fizz. Heightened conditions: evaluate each glass carefully. A double is rated Considerable or higher.",
+  "drinks": [
+   {
+    "name": "The Howitzer",
+    "classic": "French 75",
+    "desc": "Tanqueray No. 10, fresh lemon and a little sugar, topped with sparkling wine. Named after a field gun, the kind used for avalanche control.",
+    "spec": [
+     "30 ml Tanqueray No. 10",
+     "15 ml fresh lemon juice",
+     "7.5 ml simple syrup",
+     "About 75 ml prosecco or Okanagan sparkling wine",
+     "Lemon twist"
+    ],
+    "how": "Shake the gin, lemon and syrup with ice, strain into a flute and top with the sparkling wine."
+   },
+   {
+    "name": "Early Season",
+    "classic": "Intro to Aperol (Audrey Saunders, Pegu Club)",
+    "desc": "Aperol as the base, gin and lemon for backbone, a dash of Angostura. Bright and bittersweet, served up.",
+    "spec": [
+     "60 ml Aperol",
+     "30 ml gin (Kirkland Signature or Tanqueray No. 10)",
+     "22 ml fresh lemon juice",
+     "1 dash Angostura",
+     "No syrup",
+     "Lemon twist"
+    ],
+    "how": "Shake hard for 10 to 12 seconds and double-strain into a chilled coupe. Double everything for a generous single pour."
+   },
+   {
+    "name": "Pink Snow",
+    "classic": "Raspberry Buck (house original)",
+    "desc": "Gin, Chambord and fresh lemon, lengthened with ginger ale. Raspberry and ginger, and pink like snow in late spring.",
+    "spec": [
+     "45 ml Citadelle gin",
+     "15 ml Chambord",
+     "15 ml fresh lemon juice",
+     "90 ml Fever-Tree ginger ale",
+     "Lemon wheel, or a couple of raspberries"
+    ],
+    "how": "Stir the gin, Chambord and lemon in a chilled highball for 10 seconds, add ice, top with ginger ale down the side and lift once. Raspberry too faint: add 5 to 10 ml Chambord. Too sweet: add 5 ml lemon."
+   },
+   {
+    "name": "Companion Rescue",
+    "classic": "Modern Medicine (Jordan Hughes)",
+    "desc": "Bourbon, Aperol, fresh lemon and demerara, with a float of Laphroaig on top. A smoky, bittersweet cousin of the Penicillin, named for the friends who dig you out.",
+    "also": "Ask to leave the smoky float off if peat isn't your thing.",
+    "spec": [
+     "45 ml Woodford Reserve bourbon",
+     "15 ml Aperol",
+     "22.5 ml fresh lemon juice",
+     "15 ml demerara syrup (2:1)",
+     "2 dashes Angostura",
+     "7.5 ml Laphroaig 10, floated",
+     "Lemon twist"
+    ],
+    "how": "Shake everything except the Laphroaig hard with ice and strain over fresh ice in a rocks glass. Float the Laphroaig over the back of a bar spoon and finish with the twist."
+   },
+   {
+    "name": "Thunder Bird",
+    "classic": "After Schikora's Thunder Bird, Whisky Advocate",
+    "desc": "Rye, dark Jamaican rum, Campari, lime, demerara and fresh unsweetened pineapple juice. Tastes like a Caribbean holiday, with a bitter edge.",
+    "spec": [
+     "22 ml Alberta Premium rye",
+     "22 ml Myers's Original Dark (Jamaican rum)",
+     "22 ml Campari",
+     "15 ml fresh lime juice",
+     "15 ml demerara syrup (2:1)",
+     "60 ml fresh pineapple juice (or fresh juice frozen in portions)"
+    ],
+    "how": "Shake briefly (5 to 8 seconds) and strain over fresh ice in a double Old Fashioned glass.",
+    "also": "Also with: Lot 40 in place of the Alberta Premium; Appleton Estate 12 or Stiggins' Fancy Pineapple in place of the Myers's (untried)."
+   },
+   {
+    "name": "Sun Crust",
+    "classic": "Hemingway Daiquiri, house version",
+    "desc": "White rum, pink grapefruit, lime, a little maraschino and sugar. Softer and juicier than the classic: tart, bright and sunny.",
+    "spec": [
+     "37.5 ml white rum (Havana Club 3)",
+     "45 ml fresh pink or ruby grapefruit juice (not white)",
+     "30 ml fresh lime juice",
+     "22.5 ml simple syrup (1:1)",
+     "7.5 ml Luxardo maraschino"
+    ],
+    "how": "Shake hard with plenty of ice for 12 to 15 seconds and double-strain into a chilled coupe. Lemon version: swap the lime for 30 ml lemon. Tall version: build over ice in a highball and top with 60 ml soda.",
+    "also": "Also made with lemon instead of lime, or long over ice with a soda top."
+   }
+  ],
+  "gin": true
+ },
+ {
+  "id": "considerable",
+  "level": "Considerable",
+  "intro": "A full measure of spirit in every glass, shaken or stirred. Careful evaluation, cautious route-finding and conservative decision-making essential.",
+  "drinks": [
+   {
+    "name": "The Margaret-a",
+    "classic": "Margarita",
+    "desc": "Blanco tequila, Cointreau and fresh lime, served without salt.",
+    "also": "Also with: Don Julio Blanco or Altos Reposado tequila (untried); Grand Marnier in place of the Cointreau (untried).",
+    "spec": [
+     "60 ml 100% agave blanco (Altos Plata)",
+     "30 ml Cointreau",
+     "22.5 ml fresh lime juice, or more for a sharper drink"
+    ],
+    "how": "Shake hard with ice and strain over fresh ice in a rocks glass."
+   },
+   {
+    "name": "Que Sour-a",
+    "classic": "Whiskey Sour (Boston Sour)",
+    "desc": "A firm favourite next door. Whisky, fresh lemon, demerara syrup and egg white, with a silky foam and drops of Angostura.",
+    "also": "Also with: Woodford Reserve bourbon in place of the rye.",
+    "spec": [
+     "60 ml Lot 40 rye",
+     "22.5 ml fresh lemon juice",
+     "22.5 ml demerara syrup (2:1)",
+     "1 egg white",
+     "Angostura on the foam"
+    ],
+    "how": "Dry shake without ice, then shake again hard with ice. Strain and dot the bitters on the foam."
+   },
+   {
+    "name": "Persistent Weak Layer",
+    "classic": "Negroni",
+    "desc": "Gin, Campari and Carpano Antica Formula in equal parts, with an orange twist. Named for the buried snowpack layer that stays dangerous for weeks: bitter, rich, and it lingers.",
+    "also": "Also with: Tanqueray No. 10 in place of the house gin. Also as a Perfect Negroni (half Antica, half Esquimalt Dry), or with Esquimalt Rosso.",
+    "spec": [
+     "30 ml house London dry gin (Kirkland Signature)",
+     "30 ml Campari",
+     "30 ml Carpano Antica Formula",
+     "Orange twist (always)"
+    ],
+    "how": "Stir with ice for 20 to 30 seconds and strain over one large cube. Finish with the house twist. Perfect: 15 ml Antica and 15 ml Esquimalt Dry. Rosso: swap the Antica for Esquimalt Rosso."
+   },
+   {
+    "name": "The Whumpf",
+    "classic": "Manhattan",
+    "desc": "Whisky, sweet vermouth and Angostura, finished with an orange twist. A whumpf is the sound a snowpack makes when a weak layer collapses underfoot.",
+    "also": "Also with: Woodford Reserve bourbon (rounder and sweeter), or High West Rendezvous rye (untried). A dash of orange bitters alongside the Angostura (untried). Also as a Perfect Manhattan, with the vermouth split sweet and dry.",
+    "spec": [
+     "60 ml Lot 40 rye",
+     "30 ml Carpano Antica Formula",
+     "2 dashes Angostura",
+     "Orange twist"
+    ],
+    "how": "Stir with ice until very cold, then strain. Finish with the house twist. Perfect Manhattan: 15 ml Carpano Antica and 15 ml Esquimalt Dry in place of the 30 ml Antica."
+   },
+   {
+    "name": "Deep Instability",
+    "classic": "Old Fashioned",
+    "desc": "Whisky, a demerara sugar cube, Angostura and orange. Named for weakness buried deep in the snowpack: slow to show itself, then serious.",
+    "also": "Also with: Lot 40 rye, or High West Rendezvous rye (untried). A dash of orange bitters alongside the Angostura (untried).",
+    "spec": [
+     "60 ml Woodford Reserve bourbon",
+     "1 demerara sugar cube",
+     "2 to 3 dashes Angostura",
+     "A splash of water",
+     "Orange twist"
+    ],
+    "how": "Muddle the sugar with the bitters and water, add the whisky, then one large cube. Stir for 10 seconds and finish with the house twist."
+   }
+  ]
+ },
+ {
+  "id": "high",
+  "level": "High",
+  "intro": "Spirits on their own: a 45 ml pour, neat, with a drop of water or over one large cube. Very dangerous conditions: a second one is not recommended.",
+  "drinks": [],
+  "neat": [
+   {"h": "Whisky", "i": [["Lot 40", "Canadian rye, 100% rye from a copper pot still"], ["High West Rendezvous", "American straight rye blend, from Utah"], ["Alberta Premium", "Canadian 100% rye, gentle and easy"], ["Corby Royal Reserve", "Canadian rye blend, light and sweet; best with ginger ale"], ["Woodford Reserve", "Kentucky straight bourbon"], ["Laphroaig 10", "Islay single malt, heavily peated"]]},
+   {"h": "Rum", "i": [["Flor de Caña 18", "Nicaragua, aged 18 years"], ["Appleton Estate 12 Rare Casks", "Jamaica, aged 12 years"], ["Planteray Stiggins' Fancy Pineapple", "Pineapple-infused rum, best over ice"]]},
+   {"h": "Tequila & more", "i": [["Don Julio Blanco", "100% agave blanco tequila"], ["Olmeca Altos Reposado", "100% agave, lightly aged"], ["Grand Marnier Cordon Rouge", "Cognac and bitter orange, for after dinner"]]}
+  ]
+ },
+ {
+  "id": "extreme",
+  "level": "Extreme",
+  "intro": "Gin and dry vermouth, with nothing to soften them. Avoid all Martini terrain.",
+  "drinks": [
+   {
+    "name": "The Dry Martini",
+    "classic": "Not served",
+    "desc": "Tested twice, abandoned twice. The Dry Martini is closed until further notice."
+   }
+  ]
+ }
+];
+
+const gins=[
+ {"g": "Tanqueray No. 10", "s": "always", "serve": "Lime wedge. Citrus-forward, our benchmark."},
+ {"g": "Montis Whistler Alpine", "s": "always", "serve": "Lemon and a sprig of rosemary. Alpine, our favourite."},
+ {"g": "Kirkland Signature London Dry", "s": "open", "serve": "House pour, 44%. Classic and juniper-led. Lime wedge."},
+ {"g": "Citadelle", "s": "open", "serve": "Soft and slightly sweet. Lime wedge."},
+ {"g": "Salcombe Start Point", "s": "shelf", "serve": "Citrus-forward, from Devon. Lemon peel."},
+ {"g": "Afterglow", "s": "shelf", "serve": "Herbal, with lemon verbena and Thai basil; from Calgary, last batch. Lemon peel."}
+];
+
+const stock=[
+ {
+  "h": "Spirits",
+  "i": [
+   "House London dry gin (Kirkland Signature, 44%)",
+   "G&T gins (see the list above)",
+   "Monkey 47",
+   "Lot 40 rye",
+   "Alberta Premium rye",
+   "Woodford Reserve bourbon (other bourbons in the cabinet to list)",
+   "Myers's Original Dark rum",
+   "Appleton Estate 12 Rare Casks rum",
+   "Planteray Stiggins' Fancy Pineapple rum",
+   "Flor de Caña 18 rum",
+   "Blanco tequila (Olmeca Altos Plata)",
+   "Don Julio Blanco tequila",
+   "Olmeca Altos Reposado tequila",
+   "White rum (Havana Club 3)",
+   "Laphroaig 10 (Islay Scotch, for the float)",
+   "High West Rendezvous rye (neat pours)",
+   "Corby Royal Reserve rye (neat pours and highballs)"
+  ]
+ },
+ {
+  "h": "Liqueurs, vermouth & wine",
+  "i": [
+   "Campari",
+   "Aperol (fridge)",
+   "Cointreau",
+   "Grand Marnier Cordon Rouge",
+   "Carpano Antica Formula (fridge)",
+   "Esquimalt Dry (fridge, opened or not, so it's cold)",
+   "Esquimalt Rosso (fridge)",
+   "Dolin Blanc (fridge, opened or not, so it's cold)",
+   "Prosecco or Okanagan sparkling",
+   "Maraschino liqueur",
+   "Limoncello (freezer)",
+   "Chambord"
+  ]
+ },
+ {
+  "h": "Mixers & bitters",
+  "i": [
+   "Fever-Tree Indian tonic",
+   "Soda water (Fever-Tree, or from the fizz machine)",
+   "Angostura bitters",
+   "Orange bitters",
+   "Pineapple juice: fresh, or fresh frozen in 60 ml portions",
+   "Fever-Tree ginger ale"
+  ]
+ },
+ {
+  "h": "Daily observations: fresh and pantry",
+  "i": [
+   "Lemons",
+   "Limes",
+   "Oranges",
+   "Eggs",
+   "Simple syrup (1:1)",
+   "Demerara syrup (2:1) and sugar cubes",
+   "Ruby grapefruit juice, fresh (fridge)"
+  ]
+ }
+];
+
+const drinkHTML=d=>`<article class="drink">
+ <h3>${esc(d.name)}</h3><p class="classic">${esc(d.classic)}</p><p>${esc(d.desc)}</p>
+ ${d.also?`<p class="also">${esc(d.also)}</p>`:""}
+ ${d.spec?`<details><summary>How we make it</summary><ul>${d.spec.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p class="how">${esc(d.how)}</p></details>`:""}
+</article>`;
+
+const col=(t,list)=>list.length?`<div><h3 class="col">${t}</h3>${list.map(x=>`<div class="gin ${x.s}"><b>${esc(x.g)}</b><span>${esc(x.serve)}</span></div>`).join("")}</div>`:"";
+const ginHTML=`<div id="gin">
+ <h3 class="subhead">Alpine Start: gin &amp; tonic</h3>
+ <p class="intro">50 ml of gin with 100 to 125 ml Fever-Tree Indian tonic, over large ice in a balloon glass. The list changes as bottles open and run out.</p>
+ <div class="rot">${col("Always pouring",gins.filter(x=>x.s==="always"))+col("Also open",gins.filter(x=>x.s==="open"))+col("On the shelf",gins.filter(x=>x.s==="shelf"))}</div>
+ <div class="feature"><h3>Monkey 47</h3><p class="sub">A Black Forest gin with 47 botanicals, bottled at 47%. A long tonic drowns it, so it is served short, one of three ways.</p><ul><li><b>Neat.</b> 30 ml, lightly chilled but not frozen, in a small tulip glass. Rated High.</li><li><b>With soda.</b> 50 ml over one large cube, 100 ml soda, lemon twist, and a dash of orange bitters if you like. No quinine, so the botanicals come through.</li><li><b>Short G&amp;T.</b> 50 ml over ice, 100 ml Fever-Tree Indian or Mediterranean tonic, lemon twist.</li></ul></div></div>`;
+
+document.getElementById("menu").innerHTML=sections.map((s,n)=>`<section id="${s.id}" class="band${n%2?" alt":""}"><div class="wrap">
+ <h2><i style="background:${colour[s.level]}"></i>${esc(s.level)}</h2><p class="intro">${esc(s.intro)}</p>
+ ${s.drinks.length?`<div class="drinks">${s.drinks.map(drinkHTML).join("")}</div>`:""}${s.neat?`<div class="rot">${s.neat.map(g=>`<div><h3 class="col">${esc(g.h)}</h3>${g.i.map(([b,t])=>`<div class="gin"><b>${esc(b)}</b><span>${esc(t)}</span></div>`).join("")}</div>`).join("")}</div><p class="intro" style="margin-top:20px">Ask what else is open.</p>`:""}${s.gin?ginHTML:""}</div></section>`).join("");
+
+document.getElementById("stocklist").innerHTML=stock.map(c=>`<div><h3>${esc(c.h)}</h3><ul>${c.i.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
+}
+</script>
+</body>
+</html>
